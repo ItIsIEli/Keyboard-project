@@ -1,0 +1,10 @@
+# KiCad editor state and automatic backups
+*.kicad_prl
+*.lck
+.history/
+*-backups/
+_autosave-*
+~*
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
